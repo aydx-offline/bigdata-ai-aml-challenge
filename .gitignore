@@ -1,0 +1,28 @@
+# Ignore the entire data folder
+**/data/
+
+# Extra safety: ignore all big data types anywhere
+*.joblib
+*.csv
+*.jsonl
+*.zip
+*.parquet
+
+# --- Python / Data Science ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+.ipynb_checkpoints/
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- VS Code Settings ---
+.vscode/
